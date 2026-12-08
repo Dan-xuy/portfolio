@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио — Даниил Мусиенко</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Даниил Мусиенко</a>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#projects">Проекты</a>
+                <a href="#achievements">Достижения</a>
+                <a href="#contacts">Контакты</a>
+                <button id="theme-toggle" class="theme-btn">🌙 Тема</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Информация об учащимся -->
+    <section class="section" id="about">
+    <div class="container">
+        
+        <!-- Обертка для заголовка и кнопок -->
+        <div class="about-header">
+            <h1 class="section__title" style="margin-bottom: 0;">Информация об учащимся</h1>
+            
+            <!-- Сюда перенесли кнопки -->
+            <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">Все</button>
+    <button class="filter-btn" data-filter="study">Учёба</button>
+    <button class="filter-btn" data-filter="hobby">Хобби</button>
+</div>
+        </div>
+
+        <p>Ученик 10 класса, увлекаюсь информатикой и веб-разработкой. Здесь собраны мои проекты и достижения.</p>
+    </div>
+</section>
+
+    <!-- ПРОЕКТЫ -->
+<section class="section" id="projects">
+    <div class="container">
+        
+        <h2 class="section__title">Проекты</h2>
+
+        <div class="cards">
+            <!-- Карточка 1 -->
+<article class="card" data-category="study">
+    <a href="files/gold.pdf" target="_blank" class="card-link">
+        <h3>Золото в моде</h3>
+        <p>Проект об значении золота в моде</p>
+    </a>
+</article>
+
+<!-- Карточка 2 -->
+<article class="card" data-category="study">
+    <a href="files/gadgets.pdf" target="_blank" class="card-link">
+        <h3>Гаджеты и сон</h3>
+        <p>Проект о том, почему нельзя перед сном пользоваться телефоном</p>
+    </a>
+</article>
+
+<!-- Карточка 3 -->
+<article class="card" data-category="hobby">
+    <a href="files/music.pdf" target="_blank" class="card-link">
+        <h3>Музыка и человек</h3>
+        <p>Проект про то, как влияет обилие музыки на наш мозг</p>
+    </a>
+</article>
+
+    </div>
+</section>
+
+    <!-- достижения -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <h2 class="section__title">Достижения</h2>
+            <ul class="list">
+                <li>Олимпиада по информатике — призёр школьного этапа</li>
+                <li>Конкурс проектов — участник</li>
+                <li>Курс по HTML/CSS — сертификат</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <h2 class="section__title">Контакты</h2>
+            <p>Email: example@mail.ru · Telegram: @username</p>
+            <p class="footer__copy">© 2026 Даниил Мусиенко</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
